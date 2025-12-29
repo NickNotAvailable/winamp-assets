@@ -1,5 +1,15 @@
 [
   {
+    "artist": "Junko Yagami",
+    "title": "Bay City",
+    "url": "https://nicknotavailable.github.io/winamp-assets/junko-yagami-bay-city.mp3"
+  },
+  {
+    "artist": "Starship",
+    "title": "Nothing's Gonna Stop Us Now",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Starship-Nothing's-Gonna-Stop-Us-Now.mp.mp3"
+  },
+  {
     "artist": "Pet Shop Boys",
     "title": "It's a Sin",
     "url": "https://nicknotavailable.github.io/winamp-assets/Pet-Shop-Boys-Its-A-Sin.mp3"
@@ -8,16 +18,6 @@
     "artist": "Modern Talking",
     "title": "Cheri Cheri Lady",
     "url": "https://nicknotavailable.github.io/winamp-assets/Modern-Talking--Cheri-Cheri-lady.mp3"
-  },
-  {
-    "artist": "Starship",
-    "title": "Nothing's Gonna Stop Us Now",
-    "url": "https://nicknotavailable.github.io/winamp-assets/Starship-Nothing's-Gonna-Stop-Us-Now.mp.mp3"
-  },
-  {
-    "artist": "Junko Yagami",
-    "title": "Bay City",
-    "url": "https://nicknotavailable.github.io/winamp-assets/junko-yagami-bay-city.mp3"
   }
 ]
 
