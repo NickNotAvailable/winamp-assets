@@ -1,8 +1,13 @@
 [
   {
-    "artist": "Junko Yagami",
-    "title": "Bay City",
-    "url": "https://nicknotavailable.github.io/winamp-assets/junko-yagami-bay-city.mp3"
+    "artist": "Pet Shop Boys",
+    "title": "It's a Sin",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Pet-Shop-Boys-Its-A-Sin.mp3"
+  },
+  {
+    "artist": "Desireless",
+    "title": "Voyage Voyage",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Desireless-Voyage-Voyage.mp3"
   },
   {
     "artist": "Starship",
@@ -10,14 +15,49 @@
     "url": "https://nicknotavailable.github.io/winamp-assets/Starship-Nothing's-Gonna-Stop-Us-Now.mp.mp3"
   },
   {
-    "artist": "Pet Shop Boys",
-    "title": "It's a Sin",
-    "url": "https://nicknotavailable.github.io/winamp-assets/Pet-Shop-Boys-Its-A-Sin.mp3"
-  },
-  {
     "artist": "Modern Talking",
     "title": "Cheri Cheri Lady",
     "url": "https://nicknotavailable.github.io/winamp-assets/Modern-Talking--Cheri-Cheri-lady.mp3"
+  },
+  {
+    "artist": "A-ha",
+    "title": "Take On Me",
+    "url": "https://nicknotavailable.github.io/winamp-assets/A-HA-Take-On-Me.mp3"
+  },
+  {
+    "artist": "ABBA",
+    "title": "Lay All Your Love On Me",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Abba-Lay-All-Your-Love-On-Me.mp3"
+  },
+  {
+    "artist": "Alphaville",
+    "title": "Big in Japan",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Alphaville-Big-in-Japan.mp3"
+  },
+  {
+    "artist": "Alphaville",
+    "title": "Forever Young",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Alphaville-Forever-Young.mp3"
+  },
+  {
+    "artist": "Junko Yagami",
+    "title": "Bay City",
+    "url": "https://nicknotavailable.github.io/winamp-assets/junko-yagami-bay-city.mp3"
+  },
+  {
+    "artist": "Bill Withers & Grover Washington Jr.",
+    "title": "Just the Two of Us",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Just-the-Two-of-Us.mp3"
+  },
+  {
+    "artist": "Michael Jackson",
+    "title": "Smooth Criminal",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Michael-Jackson-Smooth-Criminal.mp3"
+  },
+  {
+    "artist": "Queen",
+    "title": "I Want to Break Free",
+    "url": "https://nicknotavailable.github.io/winamp-assets/Queen-I-Want-To-Break-Free.mp3"
   }
 ]
 
